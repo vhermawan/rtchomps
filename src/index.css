@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0f2c46;
+  --color-navy-deep: #0a2136;
+  --color-navy-light: #173f63;
+  --color-navy-border: #2e5578;
+  --color-amber: #f2b431;
+  --color-blue-link: #1c5d99;
+  --color-page-bg: #e8eaed;
+  --color-surface: #ffffff;
+  --color-border-card: #dde3e8;
+  --color-border-subtle: #e7ebef;
+  --color-text-primary: #1a2430;
+  --color-text-body: #33404a;
+  --color-text-muted: #5b6b7a;
+  --color-text-faint: #7c8b99;
+  --color-tint: #eaf1f8;
+  --color-success-bg: #eaf6ee;
+  --color-success-border: #bfe3ca;
+  --color-success-text: #215e37;
+
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text-body);
+  background: var(--color-page-bg);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Placeholder image pattern */
+.placeholder-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: repeating-linear-gradient(45deg, #e2e8ee, #e2e8ee 10px, #eef2f6 10px, #eef2f6 20px);
+  color: var(--color-text-faint);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  white-space: pre-line;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.placeholder-img--dark {
+  background: repeating-linear-gradient(45deg, #1c3d5c, #1c3d5c 12px, #193651 12px, #193651 24px);
+  color: rgba(255, 255, 255, 0.5);
+}
